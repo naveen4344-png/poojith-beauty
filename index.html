@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poojith Beauty Parlour</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{
+  margin:0;
+  font-family:'Inter', sans-serif;
+  background:linear-gradient(180deg,#000,#111);
+  display:flex;
+  justify-content:center;
+  color:#fff;
+}
+
+.container{
+  width:100%;
+  max-width:420px;
+  padding:24px 16px 90px;
+}
+
+.profile{
+  text-align:center;
+  margin-top:20px;
+}
+
+.profile img{
+  width:100px;
+  height:100px;
+  border-radius:50%;
+  object-fit:contain;
+  background:#000;
+  padding:8px;
+  border:3px solid gold;
+  margin-bottom:10px;
+  box-shadow:0 0 20px gold, 0 0 40px rgba(255,215,0,0.4);
+}
+
+.profile h2{
+  margin:0;
+  font-size:20px;
+  font-weight:600;
+}
+
+.profile p{
+  font-size:13px;
+  color:#ccc;
+  margin-top:6px;
+  margin-bottom:22px;
+}
+
+.link{
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  background:#111;
+  border:1px solid gold;
+  padding:15px;
+  border-radius:16px;
+  margin-bottom:14px;
+  text-decoration:none;
+  color:#fff;
+  font-size:15px;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.link:hover{
+  background:linear-gradient(90deg,gold,#d4af37);
+  color:#000;
+  transform:translateY(-2px);
+}
+
+.link::after{
+  content:"";
+  position:absolute;
+  width:100%;
+  height:100%;
+  top:0;
+  left:-100%;
+  background:linear-gradient(120deg,transparent,rgba(255,255,255,0.4),transparent);
+  transition:0.5s;
+}
+
+.link:hover::after{
+  left:100%;
+}
+
+.link i{
+  font-size:20px;
+}
+
+.bottom-bar{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  background:#000;
+  border-top:1px solid gold;
+  display:flex;
+  justify-content:space-around;
+  padding:10px 0;
+}
+
+.bottom-bar a{
+  text-decoration:none;
+  color:#fff;
+  font-size:12px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  transition:0.3s;
+}
+
+.bottom-bar a:hover{
+  color:gold;
+  transform:scale(1.1);
+}
+
+.bottom-bar i{
+  font-size:22px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="profile">
+<img src="https://i.ibb.co/0y363jk5/Whats-App-Image-2026-04-01-at-11-55-33-AM.jpg">
+<h2>Poojith Beauty Parlour</h2>
+<p>Beauty | Makeup | Bridal</p>
+</div>
+
+<a href="https://wa.me/916304028217" class="link"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+<a href="tel:6304028217" class="link"><i class="fas fa-phone"></i> Call</a>
+<a href="https://www.instagram.com/rameshnaiklavanya?igsh=MTRqMGFzY3N4emQ4bQ==" class="link"><i class="fab fa-instagram"></i> Instagram</a>
+<a href="https://www.facebook.com/share/1DcPXK67B4/?mibextid=qi2Omg" class="link"><i class="fab fa-facebook"></i> Facebook</a>
+
+</div>
+
+<div class="bottom-bar">
+  <a href="https://wa.me/916304028217">
+    <i class="fab fa-whatsapp"></i>
+    WhatsApp
+  </a>
+  <a href="https://maps.app.goo.gl/TPKNNBpHr9b2cLd3A?g_st=aw">
+    <i class="fas fa-location-dot"></i>
+    Location
+  </a>
+</div>
+
+</body>
+</html>
